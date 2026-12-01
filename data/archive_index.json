@@ -1,5 +1,10 @@
 [
     {
+        "id": "2026_11",
+        "name": "2026년 11월",
+        "filename": "archive_2026_11.json"
+    },
+    {
         "id": "2026_10",
         "name": "2026년 10월",
         "filename": "archive_2026_10.json"
