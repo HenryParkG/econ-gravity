@@ -1,27 +1,27 @@
 {
-    "last_updated": "2026-12-07 00:11:19",
+    "last_updated": "2026-12-07 15:01:56",
     "briefing": "AI 브리핑을 생성하는 중 오류가 발생했습니다. API 설정을 확인해 주세요.",
     "indices": [
         {
             "name": "KOSPI",
-            "value": "5,241.55",
-            "change": "▼ 5.01%",
+            "value": "5,230.87",
+            "change": "▼ 0.20%",
             "is_up": false,
             "is_down": true
         },
         {
             "name": "KOSDAQ",
-            "value": "711.39",
-            "change": "▼ 5.92%",
+            "value": "708.14",
+            "change": "▼ 0.46%",
             "is_up": false,
             "is_down": true
         },
         {
             "name": "USD/KRW",
-            "value": "1,318.08",
-            "change": "▲ 0.13%",
-            "is_up": true,
-            "is_down": false
+            "value": "1,313.60",
+            "change": "▼ 0.21%",
+            "is_up": false,
+            "is_down": true
         },
         {
             "name": "NASDAQ",
