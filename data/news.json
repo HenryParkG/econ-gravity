@@ -1,44 +1,94 @@
 {
-    "last_updated": "2026-12-29 00:30:45",
+    "last_updated": "2026-12-29 14:50:58",
     "briefing": "AI 브리핑을 생성하는 중 오류가 발생했습니다. API 설정을 확인해 주세요.",
     "indices": [
         {
             "name": "KOSPI",
-            "value": "nan",
-            "change": "- nan%",
-            "is_up": false,
-            "is_down": false
-        },
-        {
-            "name": "KOSDAQ",
-            "value": "nan",
-            "change": "- nan%",
-            "is_up": false,
-            "is_down": false
-        },
-        {
-            "name": "USD/KRW",
-            "value": "1,338.48",
-            "change": "▲ 0.17%",
+            "value": "5,231.72",
+            "change": "▲ 1.80%",
             "is_up": true,
             "is_down": false
         },
         {
+            "name": "KOSDAQ",
+            "value": "759.68",
+            "change": "▲ 2.98%",
+            "is_up": true,
+            "is_down": false
+        },
+        {
+            "name": "USD/KRW",
+            "value": "1,329.68",
+            "change": "▼ 0.27%",
+            "is_up": false,
+            "is_down": true
+        },
+        {
             "name": "NASDAQ",
-            "value": "25,022.50",
-            "change": "▼ 0.65%",
+            "value": "25,090.63",
+            "change": "▼ 0.38%",
             "is_up": false,
             "is_down": true
         },
         {
             "name": "S&P 500",
-            "value": "7,405.14",
-            "change": "▼ 0.35%",
+            "value": "7,418.97",
+            "change": "▼ 0.16%",
             "is_up": false,
             "is_down": true
         }
     ],
     "items": [
+        {
+            "title": "울산교육청, 사회적경제기업 제품 우선구매 기관·학교 표창 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVUthWEw3QVl5ZVRRbXZlTGVLelFTVVJnbWpFdjFZd1dMakkwOFY4R1ozYW5rMW1UeXRocXlxdVVkdGVyT1BubFFSQWFVb0RsZnRPbUJTRGllYVnSAWBBVV95cUxNZ0V4d0ROZUlIUFVQZk1fQ0RIcmFISWpHWGI2ZDZGUnpETFJiQW1ldGZXZTZDdWhlbVZPaHYtdXNmdkt4SV9nRXBQTGpaa29SSVVmUEVIWmUzYm9kQ01ZRE4?oc=5",
+            "source": "연합뉴스",
+            "summary": "내용 요약을 불러올 수 없습니다.",
+            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
+            "image_prompt": "Global Economy Technology",
+            "published_at": "2026-12-29 14:50:58",
+            "image_url": "https://images.unsplash.com/photo-1611974714028-ac8a49f70659?q=80&w=1024&auto=format&fit=crop"
+        },
+        {
+            "title": "[경제읽기] 美 쿠바 공습·배당락…코스피 부담 키우나 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02c2lYTmJPTG1rbGg3UGhFR19ISWdQTXl1UHEzbXRrZWNCc3JNM0hIb3VMSy1heXpqM1JMLXpVR2RzVXZnSjd6aWlBRE00S2tsb0V4Qg?oc=5",
+            "source": "연합뉴스TV",
+            "summary": "내용 요약을 불러올 수 없습니다.",
+            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
+            "image_prompt": "Global Economy Technology",
+            "published_at": "2026-12-29 14:50:58",
+            "image_url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=1024&auto=format&fit=crop"
+        },
+        {
+            "title": "기획차관 \"내년 재정집행, 민생 어려움 최소화 중점 두고 추진\" - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aQ2NDbTlHdzhMcThXcFgwcjFkaTlzZnRmOUFoN1R5SmJEdEJHUU9uVGpQVVRwekR6dkp1Y0ZnaFVXSzloSncxSndGYWMwT3liVWU1ZEpuQTFRejFlWE9Fb2FSMXdCSVpFOGxYaEs5ME0?oc=5",
+            "source": "연합인포맥스",
+            "summary": "내용 요약을 불러올 수 없습니다.",
+            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
+            "image_prompt": "Global Economy Technology",
+            "published_at": "2026-12-29 14:50:58",
+            "image_url": "https://images.unsplash.com/photo-1579532507581-c9817e27ca0f?q=80&w=1024&auto=format&fit=crop"
+        },
+        {
+            "title": "건설서 31만명 증발ㆍ제조도 뚝… 韓경제 ‘K자 양극화’ 늪 - 대한경제",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4ckhNdUhkS2lJYmFtWGwxYXlaR2JSWjdZeHVENVBsVlowaWEwUlVsckdKQjBzRHNlRlBWUWV4MkdNOWRQV1N3LXo5VVBqMThxNE1kVTNCeVVQLWxOMzhMLVFFb0QtemZGeWRXWkVDWExjaUtJ?oc=5",
+            "source": "대한경제",
+            "summary": "내용 요약을 불러올 수 없습니다.",
+            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
+            "image_prompt": "Global Economy Technology",
+            "published_at": "2026-12-29 14:50:58",
+            "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1024&auto=format&fit=crop"
+        },
+        {
+            "title": "지난해 부산 경제성장률 0.7%, 6년만에 최저 - 부산일보",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UbXhHcjRnREJBdnRncmtXQkQ5Z29xQWZJMXkwM21vSGtuQ2dqUXg4bzVOcGVKQUxOd3M0aWlzblNvLUNBSUQ0dGxQTFRHN21ZaVNBRjJocXZJUE9OSjhWS001dEJiN0o4Rl9XZDlRdGhvc2dY?oc=5",
+            "source": "부산일보",
+            "summary": "내용 요약을 불러올 수 없습니다.",
+            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
+            "image_prompt": "Global Economy Technology",
+            "published_at": "2026-12-29 14:50:58",
+            "image_url": "https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=80&w=1024&auto=format&fit=crop"
+        },
         {
             "title": "한경 글로벌마켓 - 한국경제TV",
             "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObFlxRXdyVmc2alpobEpoTHRHV3JTaENuOG82bnFHN0ZQWkhta01lMXJ3UjVUQjNLLUZSbExJRmRWV2ZCUUh6elA3TXpERFJJWUxjbTMyUjJ5TmFZVzdEZlFZbW1EdVFhYmdsZU5DdVotUzFETFRQSVBFd2taR2hROHBtbW1UWThqV3V6TDdxbnVTNk85Nk9rVU5sb3FCRC1LQXpZ?oc=5",
@@ -47,7 +97,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-29 00:30:45",
-            "image_url": "https://images.unsplash.com/photo-1611974714028-ac8a49f70659?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1561414927-6d86591d0c4f?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아? - 매일경제",
@@ -57,7 +107,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-29 00:30:45",
-            "image_url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1605792657660-596af9009e82?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "\"올해 아시아 최고 승자는 블랙핑크 리사\" - 연합뉴스",
@@ -67,7 +117,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-29 00:30:45",
-            "image_url": "https://images.unsplash.com/photo-1579532507581-c9817e27ca0f?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1535320903710-d9cf98bbb531?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "트럼프, 또 너냐…2% 넘게 하락한 코스피, 더 두려운 내일 - 한국경제",
@@ -77,7 +127,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-29 00:30:45",
-            "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1526304640152-d4619684e484?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "내년 경제정책 '민생 중심'…성장 온기, 일자리·금융·주거로 확산 - 정책뉴스 | 뉴스 - 대한민국 정책브리핑",
@@ -87,7 +137,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-29 00:30:45",
-            "image_url": "https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "놔두면 인류 멸망? 규제하면 경제 공황?...AI 어쩌나 - YTN 사이언스",
@@ -97,7 +147,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-28 13:40:30",
-            "image_url": "https://images.unsplash.com/photo-1561414927-6d86591d0c4f?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "일본 경제산업상 “자동차 업계 협력 움직임 긍정적” - 다나와 자동차",
@@ -107,7 +157,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-28 13:40:30",
-            "image_url": "https://images.unsplash.com/photo-1605792657660-596af9009e82?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전 - 한국경제",
@@ -117,7 +167,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-28 13:40:30",
-            "image_url": "https://images.unsplash.com/photo-1535320903710-d9cf98bbb531?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "中 청년들 왜 다시 마오쩌둥인가…경제 불만 속 커지는 추앙 열기 - 동아일보",
@@ -127,7 +177,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 21:37:50",
-            "image_url": "https://images.unsplash.com/photo-1526304640152-d4619684e484?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1554224155-273a743008a3?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "\"반도체 업황 대비는 기업에 맡기고 정부는 막힌 곳 뚫어주는 역할 해야\" ['반도체만 호황' 韓 경제의 앞날] - 파이낸셜뉴스",
@@ -137,7 +187,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 21:37:50",
-            "image_url": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "17만명 찾은 불빛축제…경제효과 120.8억 - 경상매일신문",
@@ -147,7 +197,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 21:37:50",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\" - 한국경제",
@@ -157,7 +207,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 21:37:50",
-            "image_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "고물가·내수 침체 속…제주시 민생경제 지원 ‘결실’ - 제민일보",
@@ -167,7 +217,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 13:10:41",
-            "image_url": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "中 경제 견인차 광둥, 장쑤 등 5개 성도 투자 휘청 - 아시아투데이",
@@ -177,7 +227,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 13:10:41",
-            "image_url": "https://images.unsplash.com/photo-1554224155-273a743008a3?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "충남도민 81.2% “사회연대경제 필요”… 최우선 과제는 ‘일자리·자립 지원’ - 문화일보",
@@ -187,7 +237,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 13:10:41",
-            "image_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "충남도민 81% \"사회연대경제 필요\"…핵심 가치는 '삶의 질 향상' - 연합뉴스",
@@ -197,7 +247,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 13:10:41",
-            "image_url": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1531297461136-820727183187?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "충남도, 사회연대경제 인식 확인·공동체 5년 청사진 동시 가동 - 브릿지경제",
@@ -207,7 +257,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-27 13:10:41",
-            "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "[‘지균발’ 테스트베드, 동해 ①] 지역경제 ‘한파’ 속 8만평 AIDC 향한 시민들의 기대 - 에너지경제신문",
@@ -217,7 +267,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 21:23:24",
-            "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "최태원이 다시 묻는 한국 경제의 성장 공식 - 주간조선",
@@ -227,7 +277,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 21:23:24",
-            "image_url": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "“한국, 2041년 세계 9위 경제 대국 오른다” - 에너지경제신문",
@@ -237,7 +287,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 21:23:24",
-            "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경제한방] - KBS 뉴스",
@@ -247,7 +297,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 21:23:24",
-            "image_url": "https://images.unsplash.com/photo-1531297461136-820727183187?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더] - 세계일보",
@@ -257,7 +307,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 21:23:24",
-            "image_url": "https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "[한국경제 판 바뀌었다②] 돈의 흐름이 바뀌었다…금융, AI·자본시장 중심 재편 - ER 이코노믹리뷰",
@@ -267,7 +317,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 13:30:17",
-            "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "서울 경제수도 명분 산은 잔류… \"지방 주도\" 말뿐 - 부산일보",
@@ -277,7 +327,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 13:30:17",
-            "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1494412574643-35d324698420?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "“경제수도 육성” 산은-금감원 서울 남고 한은 이전… 기준 논란 - 동아일보",
@@ -287,7 +337,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 13:30:17",
-            "image_url": "https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "“꼼수 정부와 전면전, 경제독재에서 국민 지키겠다”…투사로 변신한 한국은행 박사님들 [이번주인공] - 매일경제",
@@ -297,7 +347,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-26 13:30:17",
-            "image_url": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박 - 뉴스핌",
@@ -307,7 +357,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 22:00:21",
-            "image_url": "https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1478131313025-a1c1d7cc90b8?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "코스닥 살리기 1년 '헛바퀴'… 시장 체질개선 못해 - 매일경제",
@@ -317,7 +367,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 22:00:21",
-            "image_url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "최원용 평택시장, 평택시 지역경제 활성화 드라이브 - 인천일보",
@@ -327,7 +377,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 22:00:21",
-            "image_url": "https://images.unsplash.com/photo-1494412574643-35d324698420?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "'2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓] - 한국경제",
@@ -337,7 +387,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 22:00:21",
-            "image_url": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1491895200222-0fc4a4c35e18?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "경제성장률 13% 넘보는 대만, 신생아까지 전 국민 1인당 40만원 현금 지급 - 경기일보",
@@ -347,7 +397,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 13:32:36",
-            "image_url": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "\"10년 남았다\" 다급한 경고…한국에 찾아온 마지막 기회 - 한국경제",
@@ -357,7 +407,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 13:32:36",
-            "image_url": "https://images.unsplash.com/photo-1478131313025-a1c1d7cc90b8?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "[부고] 이근우(대한경제신문 기자)씨 모친상 - 연합뉴스",
@@ -367,7 +417,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 13:32:36",
-            "image_url": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1565514020176-dbf2277cc166?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "중국 경제 걸림돌 부동산 시장 침체, 내년엔 재고 해소 중점 - 이데일리",
@@ -377,7 +427,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-25 13:32:36",
-            "image_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "정부 '경제정책방향' 두고 온도차…경제계 \"규제·입법\"·시민사회 \"재분배\" - 뉴스핌",
@@ -387,7 +437,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-24 22:11:57",
-            "image_url": "https://images.unsplash.com/photo-1491895200222-0fc4a4c35e18?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1621370216442-de7e83464166?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "[2027 경제정책] 첫째 출산에 1천만원…소득하위 30% 기초연금 추가지원 - 연합뉴스",
@@ -397,7 +447,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-24 22:11:57",
-            "image_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1516245834210-c4c14278733f?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다 - KBS 뉴스",
@@ -407,7 +457,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-24 22:11:57",
-            "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1550565118-c974fb6255f0?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "한은 노조 \"이재명 정부 경제 독재‥한은 독립성 지킬 것\" - MBC 뉴스",
@@ -417,7 +467,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-24 22:11:57",
-            "image_url": "https://images.unsplash.com/photo-1565514020176-dbf2277cc166?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "스타트업계 \"내년 정부 경제정책방향 환영…규제 특례 의미\" - 마켓인",
@@ -427,7 +477,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-24 13:48:09",
-            "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1531297461136-820727183187?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "'경제수도 서울' 위해 산은·금감원도 남는다…108곳 수도권에 - 연합뉴스",
@@ -437,7 +487,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-24 13:48:09",
-            "image_url": "https://images.unsplash.com/photo-1621370216442-de7e83464166?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "[속보] 피치, 韓 신용등급 'AA-' 유지…내년 금리 3.75% 전망 - 한국경제",
@@ -447,7 +497,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-23 22:03:09",
-            "image_url": "https://images.unsplash.com/photo-1516245834210-c4c14278733f?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "피치, 한국 국가신용등급 'AA-' 유지…등급 전망 '안정적' - 한국경제",
@@ -457,7 +507,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-23 22:03:09",
-            "image_url": "https://images.unsplash.com/photo-1550565118-c974fb6255f0?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "한은 이전 발표에 ‘경제수도 서울’ 또 언급한 정부…“한은과 긴밀히 협의” 단서 - 조선일보",
@@ -467,7 +517,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-23 22:03:09",
-            "image_url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "한은 역대 금통위원들도 나섰다…“중앙은행은 금융·경제 중심지에 있어야” - 문화일보",
@@ -477,7 +527,7 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-23 22:03:09",
-            "image_url": "https://images.unsplash.com/photo-1531297461136-820727183187?q=80&w=1024&auto=format&fit=crop"
+            "image_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1024&auto=format&fit=crop"
         },
         {
             "title": "[2027 경제정책] 저신용·저소득층에 100만원 대출…연 4.5%로 10년 상환 - 연합뉴스",
@@ -487,56 +537,6 @@
             "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
             "image_prompt": "Global Economy Technology",
             "published_at": "2026-12-23 13:42:13",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1024&auto=format&fit=crop"
-        },
-        {
-            "title": "[경제읽기] 한국은행 세종으로…공공기관 174곳 지방 이전 - 연합뉴스TV",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FaHU2QWRRVEFzRHA0aHRtbnZ0LThyVGxPMkhPY2FxN3RyZUMtNWZWRHBSQS1PR21IQWJwOWtnaEVkQkdtV3ZqdUw0SVFjNjg2dUxSbQ?oc=5",
-            "source": "연합뉴스TV",
-            "summary": "내용 요약을 불러올 수 없습니다.",
-            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
-            "image_prompt": "Global Economy Technology",
-            "published_at": "2026-12-23 13:42:13",
-            "image_url": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?q=80&w=1024&auto=format&fit=crop"
-        },
-        {
-            "title": "[경제스냅] 신협, 한신대와 '사회연대경제 인재 양성' 협약 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16SmJLV0dzVzhZWl9iZlJJRW5mbU4yV0dfNWdGMmNEZG5tNG5sMFg2NmpMWVVxT0FFVEkySjk1WFhQOWh1RDJYQzlzOGhYb0hLU3NHZjM0MWpUbGPSAWBBVV95cUxNWDBON21DZ2xTVlZvaGRnNlBQZVlibE1OUnp2VXQ4UGhFZFdydXBFV0pzYlpfUTJ2TlI2bkFaaURSa3E2YzJfMzFlRHQ0QTcwOGQ3SEZzUDhkV3ZocTYzelM?oc=5",
-            "source": "연합뉴스",
-            "summary": "내용 요약을 불러올 수 없습니다.",
-            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
-            "image_prompt": "Global Economy Technology",
-            "published_at": "2026-12-23 13:42:13",
-            "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1024&auto=format&fit=crop"
-        },
-        {
-            "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합) - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KLVF0VEdfVTFLQi1wZG5QZ05aTTJkWjlHOFNFOXJJbEFmSndZQ2tzS3l0TzVpUVNPbUlMcDlRXzc2aC1PUGRreHdJTHFmdmxRYzZNdlI0d1YycjQ?oc=5",
-            "source": "연합뉴스",
-            "summary": "내용 요약을 불러올 수 없습니다.",
-            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
-            "image_prompt": "Global Economy Technology",
-            "published_at": "2026-12-22 22:26:45",
-            "image_url": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1024&auto=format&fit=crop"
-        },
-        {
-            "title": "[단독] ‘오바마 경제멘토’ 모리스 옵스펠드 “한은 이전하면 글로벌 위상 저하” - 서울경제",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JUHRyYVNjYkdIWVFLblJHT21VUHI1TGplYnJuMS01S3JRRWxVY0Q1T0xKRnFKclJraDZsbUducGVIM2FoWEZHbTJ2NG9fdFZLRmfSAVNBVV95cUxOdjlpOGxacHFZcEhaVE00STZlRzJYRzZLR1VGSjlaZWdPbk1OSDNsbFJQUGtnU2NGaUxUbzIwbHg0WVk3YW44NktHT2ZZNDRNSEVCSQ?oc=5",
-            "source": "서울경제",
-            "summary": "내용 요약을 불러올 수 없습니다.",
-            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
-            "image_prompt": "Global Economy Technology",
-            "published_at": "2026-12-22 22:26:45",
-            "image_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1024&auto=format&fit=crop"
-        },
-        {
-            "title": "[정준호의 부동산과 사회경제]자가점유율이 가린 주거 위기, 스페인의 교훈 - 경향신문",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSS2NhOVpSd2F3YjVvUGZxTkZ2S0pwWUE0OHFfTVdZcXV6cXQtOHFEVVozMEc4LUZiZ3E0STl2TnlGalNqUV8tZWFwbVJYd1VxMmNTc2Q4eUE4QQ?oc=5",
-            "source": "경향신문",
-            "summary": "내용 요약을 불러올 수 없습니다.",
-            "content": "### AI 리포트 생성 오류\n\n오류 상세: All attempted AI models failed or were overloaded after multiple retries.",
-            "image_prompt": "Global Economy Technology",
-            "published_at": "2026-12-22 22:26:45",
             "image_url": "https://images.unsplash.com/photo-1664575602276-acd073f104c1?q=80&w=1024&auto=format&fit=crop"
         }
     ]
