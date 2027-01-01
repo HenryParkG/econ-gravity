@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31 22:52:00",
+    "last_updated": "2027-01-01 14:16:22",
     "briefing": "AI 브리핑을 생성하는 중 오류가 발생했습니다. API 설정을 확인해 주세요.",
     "indices": [
         {
@@ -18,22 +18,22 @@
         },
         {
             "name": "USD/KRW",
-            "value": "1,328.28",
-            "change": "▼ 0.17%",
+            "value": "1,326.80",
+            "change": "▼ 0.51%",
             "is_up": false,
             "is_down": true
         },
         {
             "name": "NASDAQ",
-            "value": "24,729.82",
-            "change": "▼ 0.83%",
+            "value": "24,493.17",
+            "change": "▼ 0.96%",
             "is_up": false,
             "is_down": true
         },
         {
             "name": "S&P 500",
-            "value": "7,331.44",
-            "change": "▼ 0.84%",
+            "value": "7,265.61",
+            "change": "▼ 0.90%",
             "is_up": false,
             "is_down": true
         }
